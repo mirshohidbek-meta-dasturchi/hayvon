@@ -1,0 +1,1 @@
+Place optimized local animal images here and update image paths in js/animals.js. The source animal ZIP was not included with the uploaded brief.
